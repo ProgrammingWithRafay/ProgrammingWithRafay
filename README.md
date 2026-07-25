@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack AI Engineer | MERN | Python | PostgreSQL | Deep Learning | Computer Vision</h3>
 
 <p align="center">
-  Full-stack AI engineer and Computer Science graduate from FAST-NUCES with hands-on experience building full-stack web applications and AI-powered systems using React, Next.js, TypeScript, Node.js, and Python. I design and deploy RESTful APIs, train and serve computer vision models with YOLO, PyTorch, and OpenCV, and build CI/CD pipelines with GitHub Actions and Docker.
+  Full-stack AI engineer and Computer Science graduate from FAST-NUCES with hands-on experience building full-stack web applications and AI-powered systems using React, Next.js, TypeScript, Node.js, Django, and Python. I design and deploy RESTful APIs, train and serve computer vision models with YOLO, PyTorch, and OpenCV, and build CI/CD pipelines with GitHub Actions and Docker.
 </p>
 
 <p align="center">
